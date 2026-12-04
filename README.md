@@ -6,6 +6,9 @@ A Python tool for recording Twitch streams/VODs with synchronized chat.
 
 - Python 3.8+
 - Required packages:
+  * chat_downloader 0.2.8
+  * streamlink 7.3.0
+
   ```bash
   pip install chat_downloader==0.2.8 streamlink==7.3.0
 
@@ -47,4 +50,4 @@ Usage:
 python move_recordings.py --target D (moves the files to the D:\Recordings directory)
 
 # Change folder location
-python move_recordings.py --source "path/to/folder" (example: --source "D:\TwitchLives\WatchLater\Streams" will save the recordings to the "Streams folder")
+python move_recordings.py --source "path/to/folder" (example: --source "D:\TwitchLives\WatchLater\Streams" will save the recordings to the "Streams" folder)
